@@ -1,0 +1,43 @@
+.container {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    background-color: green;
+    color: white;
+}
+
+.cabecalho {
+    background-color: blue;
+    text-align: center;
+    color: white;
+}
+
+.titulo {
+    color: white;
+    font-weight: bold;
+    font-size: 32px;
+}
+
+.subtitulo {
+    color: white;
+}
+
+.conteudo {
+    background-color: brown;
+    color: red;
+}
+
+.conteudo > p {
+    color: #E4005A;
+    font-size: 42px;
+}
+
+.conteudo > p:nth-child(3) {
+    color: purple;
+    vertical-align: sub;
+}
+
+@media (max-width: 480px) {
+    .container {
+        background-color: #ADD8E6;
+    }
+}
